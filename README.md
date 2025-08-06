@@ -409,6 +409,6 @@ Use Amazon CloudFront to deliver your web content securely and with low latency 
 
 For questions, feedback, or collaboration opportunities, feel free to reach out:
 
-**Email**: [jayanthkumarkadali25@gmail.com](mailto:jayanthkumarkadali25@gmail.com)
+**Email**: sunitnayak2003@gmail.com
 
 ---
